@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>FORMA</title>
+<meta name="claude:search" content="FORMA é um aplicativo pessoal de musculação instalável no iPhone. Permite montar treinos, consultar uma biblioteca de exercícios com ilustrações anatômicas, registrar séries, repetições e cargas com cronômetro de descanso e acompanhar a evolução das cargas e das medidas corporais. Visual minimalista em off-white, bege e verde-oliva.">
+<meta name="description" content="Aplicativo pessoal de musculação">
+<meta name="theme-color" content="#F5F0E7">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="FORMA">
+<meta name="format-detection" content="telephone=no">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<main id="app" aria-live="polite">
+  <div class="screen"><p class="lbl">Carregando</p><h1>FORMA</h1></div>
+</main>
+<div class="restbar" id="restbar" hidden><a href="#/sessao" aria-label="Voltar ao treino; descanso em andamento"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 1.5M9.5 2.5h5"/></svg>Descanso <span>00:00</span></a></div>
+<div class="tabbar">
+  <nav aria-label="Navegação principal">
+    <a href="#/" data-tab="inicio"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5 12 4l9 6.5V20h-6v-6H9v6H3z"/></svg>Início</a>
+    <a href="#/treinos" data-tab="treinos"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="M6.5 7v10M17.5 7v10M3.5 9.5v5M20.5 9.5v5M6.5 12h11"/></svg>Treinos</a>
+    <a href="#/biblioteca" data-tab="biblioteca"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5V5a2 2 0 0 1 2-2h14v15H6a2 2 0 0 0-2 2z"/></svg>Biblioteca</a>
+    <a href="#/evolucao" data-tab="evolucao"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="M4 20V11M10 20V5M16 20v-6M2 20h20"/></svg>Evolução</a>
+    <a href="#/perfil" data-tab="perfil"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg>Perfil</a>
+  </nav>
+</div>
+<noscript><p style="padding:24px">O FORMA precisa do JavaScript ativado.</p></noscript>
+<script type="module" src="app.js"></script>
+</body>
+</html>
